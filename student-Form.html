@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registation-Form</title>
+    <style>
+        body {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            background-color: #f3f3f3;
+            font-family: gerevonda, tahoma;
+        }
+
+        h1 {
+            font-weight: 600;
+            background-color: darkgreen;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 10vh;
+            width: 100vw;
+            border-radius: 50px;
+        }
+
+        form {
+            background-color: white;
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+            margin-left: 20em;
+            flex-direction: column;
+            border-radius: 50px;
+            width: 205px;
+            height: 200px;
+            padding: 80px;
+        }
+
+        input {
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        label {
+            margin-top: 3px;
+            padding: 0.4em;
+        }
+
+        .btn {
+            margin-top: 0.4em;
+            color: white;
+            background-color: dodgerblue;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <h1>Student's Details</h1>
+        </nav>
+    </header>
+
+    <main>
+        <form method="POST" action="processing.php">
+            <label for="studentname">Student's name:</label>
+            <input type="text" name="studentname" id="studentname" placeholder="Enter your name" required>
+            <label for="class">Class</label>
+            <input type="text" name="class" id="class" placeholder="class name" aria-required="true" required>
+
+            <label for="club">Club of interest:</label>
+            <input list="club" id="club" name="club" placeholder="e.g Debate club,Art club">
+
+            <datalist id="club">
+                <option value="Science club">
+                <option value="Debate club">
+                <option value="Drama club">
+                <option value="Art club">
+                <option value="Chess club">
+                <option value="Mathematics club">
+                <option value="Cooking club">
+            </datalist>
+            <input type="submit" name="submit" value="submit" class="btn">
+        </form>
+    </main>
+
+
+</body>
+
+</html>
